@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2010 Nissan Armada Platinum 4WD — $4,000 OBO</title>
+<meta name="description" content="2010 Nissan Armada Platinum 4WD. 5.6L V8, 4WD, factory tow package, seats 7. Salvage title, priced accordingly. $4,000 OBO — Dayton, Oregon.">
+<meta property="og:title" content="2010 Nissan Armada Platinum 4WD — $4,000 OBO">
+<meta property="og:description" content="5.6L V8, 4WD, factory tow package, seats 7. Runs and drives smooth. Salvage title, priced for what it is.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="photos/01-exterior-side.jpeg">
+<style>
+  :root{
+    --bg:#0d0f12;
+    --panel:#15181d;
+    --panel-2:#1b1f26;
+    --line:#2a2f38;
+    --text:#e8eaed;
+    --muted:#9aa2ad;
+    --accent:#d94a2b;      /* burnt orange-red */
+    --accent-2:#f0803c;
+    --gold:#c8a24a;
+    --green:#3c9a5f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    text-align:center;
+    padding:38px 18px 30px;
+    background:
+      radial-gradient(120% 90% at 50% 0%, rgba(217,74,43,.16), transparent 60%),
+      linear-gradient(180deg,#101216 0%, #0d0f12 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .eyebrow{
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    font-size:.72rem;
+    color:var(--accent-2);
+    font-weight:700;
+    margin-bottom:10px;
+  }
+  .hero h1{
+    font-size:clamp(1.7rem,6vw,3rem);
+    line-height:1.08;
+    font-weight:800;
+    letter-spacing:-.01em;
+  }
+  .hero h1 .trim{color:var(--muted);font-weight:600;display:block;font-size:.5em;letter-spacing:.05em;margin-top:8px;text-transform:uppercase}
+  .pricerow{
+    display:flex;flex-wrap:wrap;gap:10px 22px;
+    align-items:center;justify-content:center;
+    margin-top:20px;
+  }
+  .price{font-size:clamp(2rem,8vw,3.4rem);font-weight:800;color:#fff}
+  .price small{font-size:.4em;color:var(--muted);font-weight:600;letter-spacing:.05em;margin-left:6px}
+  .quickbadges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+  .qb{
+    background:var(--panel-2);border:1px solid var(--line);
+    border-radius:999px;padding:6px 14px;font-size:.82rem;color:var(--text);
+    font-weight:600;
+  }
+  .salvage{
+    display:inline-block;margin-top:18px;
+    background:rgba(217,74,43,.12);
+    border:1px solid var(--accent);
+    color:var(--accent-2);
+    font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    font-size:.78rem;padding:9px 16px;border-radius:8px;
+  }
+
+  /* ---------- CTA BUTTONS ---------- */
+  .callbtn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    background:linear-gradient(180deg,var(--accent-2),var(--accent));
+    color:#fff;font-weight:800;text-decoration:none;
+    padding:16px 26px;border-radius:12px;
+    font-size:1.15rem;letter-spacing:.01em;
+    box-shadow:0 8px 24px rgba(217,74,43,.35);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .callbtn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(217,74,43,.45)}
+  .callbtn:active{transform:translateY(0)}
+  .hero .callbtn{margin-top:22px}
+  .callbtn .sub{font-size:.72rem;font-weight:600;opacity:.85;display:block;letter-spacing:.05em}
+
+  /* ---------- GALLERY ---------- */
+  section{padding:44px 0}
+  .section-title{
+    font-size:1.35rem;font-weight:800;margin-bottom:4px;letter-spacing:-.01em;
+  }
+  .section-sub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+  }
+  .gallery figure{
+    position:relative;overflow:hidden;border-radius:10px;
+    background:var(--panel);border:1px solid var(--line);
+    cursor:pointer;aspect-ratio:4/3;
+  }
+  .gallery figure.tall{aspect-ratio:3/4}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+  .gallery figure:hover img{transform:scale(1.05)}
+  .gallery figcaption{
+    position:absolute;left:0;right:0;bottom:0;
+    background:linear-gradient(0deg,rgba(0,0,0,.78),transparent);
+    color:#fff;font-size:.74rem;font-weight:600;letter-spacing:.02em;
+    padding:18px 10px 8px;
+  }
+  .gallery figure.hero-shot{grid-column:span 3;aspect-ratio:16/9}
+  @media(max-width:640px){
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .gallery figure.hero-shot{grid-column:span 2;aspect-ratio:16/10}
+  }
+
+  /* ---------- STRAIGHT TALK ---------- */
+  .straight{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-left:4px solid var(--accent);
+    border-radius:12px;padding:24px 26px;
+  }
+  .straight h2{font-size:1.1rem;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-2);margin-bottom:12px}
+  .straight p{color:#d4d8dd;font-size:1.02rem}
+  .straight .cel{color:var(--gold);font-weight:600}
+
+  /* ---------- SPECS ---------- */
+  .specgrid{
+    display:grid;grid-template-columns:1fr 1fr;gap:16px;
+  }
+  @media(max-width:640px){.specgrid{grid-template-columns:1fr}}
+  .speccard{
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:12px;padding:22px 22px 8px;
+  }
+  .speccard h3{
+    font-size:.82rem;text-transform:uppercase;letter-spacing:.14em;
+    color:var(--accent-2);margin-bottom:14px;font-weight:700;
+    display:flex;align-items:center;gap:8px;
+  }
+  .speccard ul{list-style:none}
+  .speccard li{
+    display:flex;justify-content:space-between;gap:14px;
+    padding:11px 0;border-bottom:1px solid var(--line);
+    font-size:.95rem;
+  }
+  .speccard li:last-child{border-bottom:none}
+  .speccard li .k{color:var(--muted)}
+  .speccard li .v{color:var(--text);font-weight:700;text-align:right}
+  .speccard.trim li{justify-content:flex-start;gap:10px}
+  .speccard.trim li::before{content:"✓";color:var(--green);font-weight:800}
+  .speccard.trim li .k{color:var(--text);font-weight:600}
+
+  .tagline{
+    text-align:center;font-size:clamp(1.2rem,4.5vw,1.9rem);
+    font-weight:800;letter-spacing:-.01em;line-height:1.2;
+    padding:8px 0 4px;
+  }
+  .tagline .hl{color:var(--accent-2)}
+
+  /* ---------- FINAL CTA ---------- */
+  .finalcta{
+    text-align:center;
+    background:
+      radial-gradient(120% 120% at 50% 0%, rgba(217,74,43,.18), transparent 65%),
+      var(--panel);
+    border:1px solid var(--line);border-radius:16px;
+    padding:40px 24px;
+  }
+  .finalcta h2{font-size:clamp(1.4rem,5vw,2rem);font-weight:800;margin-bottom:6px}
+  .finalcta p{color:var(--muted);margin-bottom:24px}
+  .phone-lg{font-size:clamp(1.6rem,7vw,2.4rem);font-weight:800;letter-spacing:.01em}
+  .meta-line{
+    display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;
+    margin-top:24px;color:var(--muted);font-size:.9rem;
+  }
+  .meta-line span{display:inline-flex;align-items:center;gap:6px}
+
+  footer{
+    text-align:center;color:var(--muted);font-size:.8rem;
+    padding:30px 18px 44px;border-top:1px solid var(--line);
+  }
+  footer .disc{max-width:640px;margin:0 auto 10px;line-height:1.5}
+
+  /* ---------- LIGHTBOX ---------- */
+  .lb{
+    position:fixed;inset:0;background:rgba(0,0,0,.94);
+    display:none;align-items:center;justify-content:center;z-index:100;
+    padding:20px;
+  }
+  .lb.open{display:flex}
+  .lb img{max-width:100%;max-height:88vh;border-radius:8px;object-fit:contain}
+  .lb-close{
+    position:absolute;top:16px;right:20px;color:#fff;font-size:2.2rem;
+    cursor:pointer;line-height:1;font-weight:300;background:none;border:none;
+  }
+  .lb-nav{
+    position:absolute;top:50%;transform:translateY(-50%);
+    background:rgba(255,255,255,.1);border:none;color:#fff;
+    font-size:2rem;cursor:pointer;padding:14px 18px;border-radius:10px;
+    user-select:none;
+  }
+  .lb-prev{left:14px}.lb-next{right:14px}
+  .lb-count{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#bbb;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">For Sale By Owner · Dayton, Oregon</div>
+  <h1>2010 Nissan Armada<span class="trim">Platinum · 4WD · Seats 7</span></h1>
+  <div class="pricerow">
+    <div class="price">$4,000<small>OBO</small></div>
+  </div>
+  <div class="quickbadges">
+    <span class="qb">5.6L V8 · 317 HP</span>
+    <span class="qb">4-Wheel Drive</span>
+    <span class="qb">225K Miles</span>
+    <span class="qb">Factory Tow Package</span>
+  </div>
+  <div><span class="salvage">⚠ Salvage Title — Sold As-Is, Priced Accordingly</span></div>
+  <div>
+    <a class="callbtn" href="tel:+19712379248">
+      📞 Call or Text (971) 237-9248
+      <span class="sub"></span>
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- GALLERY -->
+  <section id="photos">
+    <div class="section-title">Photos</div>
+    <div class="section-sub">Tap any photo to enlarge.</div>
+    <div class="gallery" id="gallery">
+      <figure class="hero-shot" data-full="photos/01-exterior-side.jpeg">
+        <img src="photos/01-exterior-side.jpeg" alt="2010 Nissan Armada Platinum exterior, driver side" loading="eager">
+        <figcaption>Driver-side profile</figcaption>
+      </figure>
+      <figure data-full="photos/02-exterior-rear.jpeg">
+        <img src="photos/02-exterior-rear.jpeg" alt="Armada rear three-quarter view" loading="lazy">
+        <figcaption>Rear three-quarter</figcaption>
+      </figure>
+      <figure data-full="photos/09.jpeg" class="tall">
+        <img src="photos/09.jpeg" alt="Driver cockpit, steering wheel and dash" loading="lazy">
+        <figcaption>Driver cockpit</figcaption>
+      </figure>
+      <figure data-full="photos/03-interior-front.jpeg">
+        <img src="photos/03-interior-front.jpeg" alt="Front dash, navigation and Bose audio" loading="lazy">
+        <figcaption>Dash · Nav · Bose</figcaption>
+      </figure>
+      <figure data-full="photos/05.jpeg">
+        <img src="photos/05.jpeg" alt="Moonroof open, dashboard and center stack" loading="lazy">
+        <figcaption>Moonroof &amp; console</figcaption>
+      </figure>
+      <figure data-full="photos/08.jpeg" class="tall">
+        <img src="photos/08.jpeg" alt="Front leather seats with Platinum embroidery" loading="lazy">
+        <figcaption>Platinum leather seats</figcaption>
+      </figure>
+      <figure data-full="photos/07.jpeg" class="tall">
+        <img src="photos/07.jpeg" alt="Second-row captain's chairs in leather" loading="lazy">
+        <figcaption>Second row</figcaption>
+      </figure>
+      <figure data-full="photos/06.jpeg" class="tall">
+        <img src="photos/06.jpeg" alt="Third-row leather seating" loading="lazy">
+        <figcaption>Third row</figcaption>
+      </figure>
+      <figure data-full="photos/04-interior-rear.jpeg">
+        <img src="photos/04-interior-rear.jpeg" alt="Rear seating area" loading="lazy">
+        <figcaption>Rear seating</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STRAIGHT TALK -->
+  <section id="straight">
+    <div class="straight">
+      <h2>Straight Talk</h2>
+      <p>
+        Runs and drives smooth. Everything works. Check engine light comes and
+        goes — no driveability issues. Priced for what it is: a strong, capable
+        truck for someone who needs it to <em>work</em>, not to flip.
+        <span class="cel">Come drive it.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section id="specs">
+    <div class="section-title">The Details</div>
+    <div class="section-sub">Everything the flyer says — laid out plain.</div>
+    <div class="specgrid">
+      <div class="speccard">
+        <h3>⚙ Power &amp; Drivetrain</h3>
+        <ul>
+          <li><span class="k">Engine</span><span class="v">5.6L V8</span></li>
+          <li><span class="k">Horsepower</span><span class="v">317 HP</span></li>
+          <li><span class="k">Torque</span><span class="v">385 lb-ft</span></li>
+          <li><span class="k">Transmission</span><span class="v">5-Spd Auto · Tow/Haul</span></li>
+          <li><span class="k">Drivetrain</span><span class="v">4-Wheel Drive</span></li>
+          <li><span class="k">Towing</span><span class="v">Factory Tow Package</span></li>
+          <li><span class="k">Seating</span><span class="v">Seats 7</span></li>
+          <li><span class="k">Mileage</span><span class="v">225,000</span></li>
+        </ul>
+      </div>
+      <div class="speccard trim">
+        <h3>★ Platinum Trim</h3>
+        <ul>
+          <li><span class="k">Leather Seating</span></li>
+          <li><span class="k">Heated Seats + Heated Wheel</span></li>
+          <li><span class="k">Moonroof</span></li>
+          <li><span class="k">Power Liftgate</span></li>
+          <li><span class="k">Navigation</span></li>
+          <li><span class="k">Bose Premium Audio</span></li>
+          <li><span class="k">Backup Camera</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAGLINE -->
+  <section style="padding-top:8px">
+    <div class="tagline">
+      <span class="hl">V8 Power</span> — Great for Pulling RVs &amp; Boats
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="contact">
+    <div class="finalcta">
+      <h2>Ready to take a look?</h2>
+      <p>Serious buyers welcome. Call or text anytime.</p>
+      <a class="callbtn" href="tel:+19712379248">
+        📞 <span class="phone-lg">(971) 237-9248</span>
+      </a>
+      <div class="meta-line">
+        <span>📍 Dayton, Oregon</span>
+        <span>🔑 VIN available on request</span>
+        <span>💵 $4,000 OBO</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="disc">
+    <strong>Salvage title.</strong> This vehicle is sold as-is with no warranty
+    expressed or implied. Priced accordingly — no surprises. VIN provided on request.
+  </div>
+  <div>2010 Nissan Armada Platinum 4WD · Dayton, Oregon</div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true">
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next">&#8250;</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<script>
+(function(){
+  var figs = Array.prototype.slice.call(document.querySelectorAll('#gallery figure'));
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCount = document.getElementById('lbCount');
+  var idx = 0;
+  function show(i){
+    idx = (i + figs.length) % figs.length;
+    var full = figs[idx].getAttribute('data-full');
+    lbImg.src = full;
+    lbImg.alt = figs[idx].querySelector('img').alt;
+    lbCount.textContent = (idx+1) + ' / ' + figs.length;
+  }
+  function open(i){ show(i); lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  figs.forEach(function(f,i){ f.addEventListener('click', function(){ open(i); }); });
+  document.getElementById('lbClose').addEventListener('click', close);
+  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); show(idx+1); });
+  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); show(idx-1); });
+  lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape') close();
+    else if(e.key === 'ArrowRight') show(idx+1);
+    else if(e.key === 'ArrowLeft') show(idx-1);
+  });
+})();
+</script>
+</body>
+</html>
